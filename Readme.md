@@ -24,7 +24,7 @@ The project demonstrates the use of Power BI, Power Query, DAX, and business int
 
 **Source:** https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/EHQ53/CSV/1.0/en
 
-Data.gov.ie / Central Statistics Office (CSO) Ireland
+            Data.gov.ie / Central Statistics Office (CSO) Ireland
 
 **Time Period:** 2018 Q1 – 2026 Q1
 
@@ -217,10 +217,10 @@ Ireland Labour Market & Earnings Intelligence Dashboard
 │   └── architecture-diagram.png
 │
 ├── Screenshots
-│   ├── dashboard-page1.png
-│   ├── dashboard-page2.png
-│   ├── dashboard-page3.png
-│   └── dashboard-page4.png
+│   ├── Dashboard-page1.png
+│   ├── Dashboard-page2.png
+│   ├── Dashboard-page3.png
+│   └── Dashboard-page4.png
 │
 ├── DAX-Measures
 │   └── dax-measures.md
