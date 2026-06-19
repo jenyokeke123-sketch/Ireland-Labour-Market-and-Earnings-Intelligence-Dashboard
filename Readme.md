@@ -22,7 +22,9 @@ The project demonstrates the use of Power BI, Power Query, DAX, and business int
 
 **Dataset:** EHQ53 - Average Earnings, Hours Worked, Employment and Labour Costs
 
-**Source:** Data.gov.ie / Central Statistics Office (CSO) Ireland
+**Source:** https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/EHQ53/CSV/1.0/en
+
+Data.gov.ie / Central Statistics Office (CSO) Ireland
 
 **Time Period:** 2018 Q1 – 2026 Q1
 
