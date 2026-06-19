@@ -109,25 +109,25 @@ Provides deeper analytical insights through advanced Power BI visualizations.
 
 ### Executive Overview
 
-![Dashboard Page 1](Screenshots/dashboard-page1.png)
+![Dashboard Page 1](Screenshots/Dashboard-page1.png)
 
 ---
 
 ### Earnings Analytics
 
-![Dashboard Page 2](Screenshots/dashboard-page2.png)
+![Dashboard Page 2](Screenshots/Dashboard-page2.png)
 
 ---
 
 ### Employment Analytics
 
-![Dashboard Page 3](Screenshots/dashboard-page3.png)
+![Dashboard Page 3](Screenshots/Dashboard-page3.png)
 
 ---
 
 ### Advanced Analytics
 
-![Dashboard Page 4](Screenshots/dashboard-page4.png)
+![Dashboard Page 4](Screenshots/Dashboard-page4.png)
 
 ---
 
