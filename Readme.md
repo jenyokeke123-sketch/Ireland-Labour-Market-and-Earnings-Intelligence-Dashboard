@@ -245,7 +245,7 @@ Ireland Labour Market & Earnings Intelligence Dashboard
 
 ## Author
 
-**Jenyokeke**
+**Michelle Obi**
 
 Research Project
 
